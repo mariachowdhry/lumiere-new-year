@@ -40,8 +40,3 @@ Edit the ticket prices inside index.html.
 - No real payment processing is included.
 - A backend or booking service is required for real reservations.
 
-## Support
-Contact: [Your Support Email]
-
-## License
-[Insert your chosen license terms]
